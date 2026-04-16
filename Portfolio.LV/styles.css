@@ -1,0 +1,146 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+background: linear-gradient(45deg, #330000f6, #000000);
+  line-height: 1.6;
+  color: white;
+}
+
+
+header {
+  text-align:center;
+  padding: 40px 20px;
+  border-bottom: 1px solid #222;
+}
+
+header h1 {
+  color: #ff0000;
+  font-size: 45px;
+  /* background: linear-gradient(90deg,#000000 50%, red); */
+  /* border-color: #ff0000; */
+  border-style:initial;
+  text-shadow:
+    1px 1px 2px rgb(125, 0, 0),
+    0 0 1em rgb(0, 0, 0),
+    0 0 0.2em rgb(0, 0, 0);
+  /* text-shadow: 1px 1px 2px #ffffff; */
+}
+
+header p {
+  color: rgb(255, 215, 0);
+  margin-top: 5px;
+}
+
+
+
+main {
+  max-width: 900px;
+  margin: auto;
+  padding: 30px 20px;
+}
+
+section {
+  margin-bottom: 40px;
+  animation: fadeIn 1s ease;
+}
+
+h2 {
+  color: gold;
+  margin-bottom: 15px;
+  border-bottom: 1px solid #222;
+  padding-bottom: 5px;
+}
+
+/* ITEMS */
+.item {
+  margin-bottom: 20px;
+  padding: 15px;
+  border-left: 3px solid red;
+  background: #111;
+  transition: 0.3s;
+}
+
+.item:hover {
+  transform: translateX(5px);
+  background: #151515;
+}
+
+.item h3 {
+  color: #ff4d4d;
+}
+
+.item span {
+  font-size: 13px;
+  color: gold;
+}
+
+.skills ul {
+  display: flex;
+  flex-wrap: wrap;
+  list-style: none;
+}
+
+.skills li {
+  background: #111;
+  padding: 8px 12px;
+  margin: 5px;
+  border: 1px solid red;
+  border-radius: 20px;
+  transition: 0.3s;
+}
+
+.skills li:hover {
+  background: red;
+}
+
+footer {
+  text-align: center;
+  padding: 20px;
+  border-top: 1px solid #222;
+  font-size: 14px;
+}
+
+ footer {
+  border-top: 1px solid #222;
+  padding: 30px 20px;
+  text-align: center;
+}
+
+footer .contact h3 {
+  color: gold;
+  margin-bottom: 10px;
+}
+
+footer .contact p {
+  font-size: 14px;
+  margin: 5px 0;
+  opacity: 0.8;
+}
+
+footer .contact p:hover {
+  color: red;
+  cursor: pointer;
+}
+
+footer .copy {
+  margin-top: 15px;
+  font-size: 12px;
+  opacity: 0.5;
+}
+
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
